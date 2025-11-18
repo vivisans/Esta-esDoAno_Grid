@@ -1,0 +1,147 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #e68cc3;
+    background: linear-gradient(90deg, rgba(230, 140, 195, 0.98) 12%, rgba(219, 215, 94, 1) 35%, rgba(232, 142, 58, 1) 64%,
+    rgba(60, 189, 240, 1) 90%);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+    padding: 20px; 
+    font-family: Trebuchet MS, sans-serif;
+}
+
+#alpha{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 60px;
+    width: 100%;
+    max-width: 1600px;
+}
+
+.beta {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    box-sizing: border-box;        
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+}
+
+img{
+    width: 100%;
+    height: auto;       
+    border-radius: 8px;
+    margin-top: auto;
+    
+}
+
+.img-container{
+    padding: 10px;
+}
+
+.img-container img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+h1{
+    margin: 0;
+}
+
+h3{
+    margin: 0;
+}
+
+
+#p{
+    background: #EEAECA;
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(230, 85, 99, 1) 92%);
+}
+
+#v{
+    background: #edd42f;
+    background: radial-gradient(circle, rgba(237, 212, 47, 1) 0%, rgba(230, 174, 85, 1) 92%);
+}
+
+#o{
+    background: #ed8a2d;
+    background: radial-gradient(circle, rgba(237, 138, 45, 1) 0%, rgba(232, 80, 70, 1) 92%);
+}
+
+#i{
+    background: #2dc7ed;
+    background: radial-gradient(circle, rgba(45, 199, 237, 1) 0%, rgba(70, 89, 232, 1) 64%);
+}
+
+ @media (max-width: 1024px) {
+    #alpha {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+    
+    .beta {
+        padding: 18px;
+    }
+}
+
+ @media (max-width: 768px) {
+    #alpha {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    h1 {
+        font-size: 1.6rem;
+    }
+    
+    h3 {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    #alpha {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    body {
+        padding: 15px;
+    }
+    
+    .beta {
+        padding: 15px;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    h3 {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 400px) {
+    body {
+        padding: 10px;
+    }
+    
+    .beta {
+        padding: 12px;
+    }
+    
+    h1 {
+        font-size: 1.4rem;
+    }
+}
